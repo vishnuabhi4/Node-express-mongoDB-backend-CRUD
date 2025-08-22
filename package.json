@@ -1,0 +1,18 @@
+{
+  "name": "assignment-13",
+  "version": "1.0.0",
+  "description": "Backend assignment",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "nodemon start",
+    "start": "node server.js"
+  },
+  "author": "Vishnu v",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2",
+    "nodemon": "^3.1.10"
+  }
+}
